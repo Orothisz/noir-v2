@@ -1,0 +1,1 @@
+export default function Forbidden(){return <section className='container'><h1>403</h1><p>Forbidden.</p></section>}

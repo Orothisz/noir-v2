@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noirmun.com/sitemap.xml

@@ -1,0 +1,1 @@
+export default function AdminRouteNote(){return <section className='container'><h1>Admin Route</h1><p>Use /admin or /adminv1.</p></section>}

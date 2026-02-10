@@ -1,0 +1,2 @@
+import { COMMITTEES } from '../config/site';
+export default function Committees(){return <section className='container'><h1>Committees</h1>{COMMITTEES.map(c=><article key={c.name} className='card'><h3>{c.name}</h3><p>{c.agenda}</p></article>)}</section>}

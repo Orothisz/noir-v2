@@ -1,0 +1,1 @@
+export default function Login(){return <section className='container'><h1>Login</h1><p>Auth portal retained for route compatibility. Enable Supabase auth + turnstile to activate secure login.</p></section>}

@@ -1,0 +1,1 @@
+export default function Verified(){return <section className='container'><h1>Verified</h1><p>Email/account verification complete.</p></section>}

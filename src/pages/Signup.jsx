@@ -1,0 +1,1 @@
+export default function Signup(){return <section className='container'><h1>Signup</h1><p>Signup route retained with turnstile compatibility endpoint at <code>/api/turnstile-verify</code>.</p></section>}
