@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function BestMunDelhi(){return <section className='container'><h1>Best MUN in Delhi / Faridabad</h1><p>Noir MUN offers premium committees, robust assistance, and high-impact delegate outcomes.</p><p><Link to='/register' className='btn'>Register</Link></p></section>}

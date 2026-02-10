@@ -1,0 +1,17 @@
+{
+  "heroTitle": "Noir MUN — Whispers Today, Echo Tomorrow",
+  "heroSubtitle": "Premium Model UN experience with elite committees, strategic prep, and measurable delegate outcomes.",
+  "announcement": "Registrations open now. Limited preferred-allotment seats.",
+  "registerUrl": "https://noirmun.com/register",
+  "whatsapp": "https://wa.me/918595511056",
+  "theme": {
+    "accent": "#d6c089",
+    "background": "#050516"
+  },
+  "images": {
+    "heroBackdrop": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1800&q=80",
+    "venue": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=80"
+  },
+  "assistanceIntro": "Full prep stack: AI chat, rubric guidance, and committee briefs.",
+  "footerText": "© Noir MUN — All rights reserved"
+}

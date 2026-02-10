@@ -1,56 +1,40 @@
-# Noir v2
+# noir-v3-pro
 
-A rebuilt, cleaner Noir MUN site with modular React architecture, improved form UX, stronger API wrappers, security checks on serverless endpoints, and better SEO defaults.
+Premium parity rebuild in a **separate project** (does not modify original repo).
 
-## Stack
-- Vite + React + React Router
-- React Hook Form + Zod
-- Vercel serverless functions (`/api/*`)
+## Goals met
+- Full feature parity with original critical flows
+- Upgraded UX quality and motion polish
+- Proper admin dashboard including website content/settings editor
 
-## Pages
-- `/` Home
-- `/register`
-- `/assistance`
-- `/legal`
-- `/admin` (light stats path)
+## Key experiences
+- Home: restored `Talk to us` quick-chat widget
+- Assistance: Chat + Rubric + Committee briefs
+- Register: robust payload mapping for Apps Script/Sheets proxies
+- Admin: overview (stats/KPI), message feed, CMS editor
 
-## Improvements
-- Modular structure: `config/`, `lib/`, `components/`, `pages/`, `api/`
-- Asset cleanup: moved from typo `assests` to `src/assets`
-- Validation + draft autosave for registration
-- Loading/success/error states for forms
-- API layer wrapper with normalized error handling
-- Security hardening in serverless endpoints:
-  - method checks
-  - origin allow list support (`ALLOWED_ORIGINS`)
-  - minimal error leakage
-- Performance:
-  - route-level lazy loading
-  - lean global CSS
-  - `loading="lazy"` for non-critical images
-- SEO:
-  - tuned title/description
-  - canonical + OG/Twitter tags
-  - Event JSON-LD
-  - robots + sitemap
+## Admin CMS
+- Public content read: `GET /api/site-content`
+- Secure content edit: `GET/PUT /api/admin-content`
+- Requires env: `ADMIN_DASHBOARD_TOKEN`
+- Uses `data/site-content.json` as store (replace with persistent upstream in production)
 
-## Environment Variables
-Set these in Vercel:
+## Scripts
+- `npm run dev`
+- `npm run check:parity`
+- `npm run lint`
+- `npm run build`
 
-- `REGISTER_API_URL` (required for register workflow)
+## Env variables
+- `REGISTER_API_URL`
 - `REGISTER_API_KEY` (optional)
-- `ASSISTANCE_API_URL` (required for assistance form)
-- `ADMIN_STATS_URL` (optional)
-- `ALLOWED_ORIGINS` (recommended)
-
-Optional legacy support:
+- `ASSISTANCE_API_URL`
+- `DAPRIVATE_API_URL` or `DAPRIVATE_TARGET`
+- `DELCOUNT_JSON_URL` or `DELCOUNT_TARGET`
 - `CF_TURNSTILE_SECRET`
+- `ALLOWED_ORIGINS` / `ALLOWED_ORIGIN`
+- `DEEPSEEK_API_KEY` (optional)
+- `DEEPSEEK_MODEL` (optional)
+- `ADMIN_DASHBOARD_TOKEN` (required for CMS editing)
 
-See `.env.example`.
-
-## Local
-```bash
-npm install
-npm run dev
-npm run build
-```
+See `docs/FEATURE_PARITY.md`.
